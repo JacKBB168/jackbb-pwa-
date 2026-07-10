@@ -1,0 +1,15 @@
+{
+  "name": "JackBB AI 戰情中心",
+  "short_name": "JackBB AI",
+  "description": "JackBB 雁行投資作戰指揮中心",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
+
